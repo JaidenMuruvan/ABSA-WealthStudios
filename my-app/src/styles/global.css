@@ -1,0 +1,47 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #e81313;
+    --primary-dark: #8f0e15;
+    --background: #f7f9fc;
+    --card-bg: #fefefe;
+    --text-dark: #575757;
+    --text-light: #b5b5b5;
+    --border: #dedede;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    background-color: var(--background);
+    color: var(--text-dark);
+}
+
+button {
+    padding: 10px 16px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.2s ease;
+}
+
+button.primary {
+    background-color: var(--primary);
+    color: white
+}
+
+button.primary:hover {
+    background-color: var(--primary-dark)
+}
+
+.card {
+    background-color: var(--card-bg);
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+}
